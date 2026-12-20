@@ -4,4 +4,16 @@
 
 # The Wedding Photos Button
 
-One self-incriminating bug-report subject line.
+A single self-incriminating bug-report subject line. The reporter tapped
+delete twice just to confirm delete worked — on the only copies of their
+wedding photos. The program assembles the confession from four beats,
+checks it stays on one line within 200 characters, and writes it to
+`/output/entry.txt`.
+
+## Run
+
+```sh
+python3 main.py
+```
+
+Writes the line to `/output/entry.txt` (UTF-8) and echoes it to stdout.
